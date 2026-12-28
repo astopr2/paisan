@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>หน้าหลักการประเมินครูผู้ช่วย (2 ปี 4 ครั้ง) — นายไพศาล จันติ</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans Thai"', 'Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            ochre: {
+              50: '#FBF8F1',
+              100: '#F5ECDA',
+              200: '#EAD5B0',
+              300: '#DCBA7E',
+              400: '#CC9A4C',
+              500: '#B47B2B',
+              600: '#94611D',
+              700: '#764B16',
+              800: '#5C3B14',
+              900: '#462D11',
+            },
+            ink: {
+              800: '#272E38',
+              900: '#181D24',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #FBF8F1;
+      color: #181D24;
+    }
+    .hero-pattern {
+      background-color: #2A1D0E;
+      background-image:
+        radial-gradient(circle at 18% 20%, rgba(212, 160, 72, 0.28), transparent 45%),
+        radial-gradient(circle at 85% 80%, rgba(180, 123, 43, 0.22), transparent 45%),
+        linear-gradient(135deg, #2A1D0E 0%, #3E2A14 55%, #5C3B14 100%);
+    }
+    .gold-divider {
+      background: linear-gradient(90deg, #B47B2B 0%, #E0B86A 50%, #B47B2B 100%);
+    }
+    .card-hover {
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px -8px rgba(92, 59, 20, 0.14);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-ochre-200 selection:text-ochre-900">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-ochre-200/80 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 gap-3">
+        <!-- Brand -->
+        <a href="#home" class="flex items-center gap-3 min-w-0">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-ochre-500 to-ochre-700 text-white flex items-center justify-center shadow-sm shrink-0">
+            <i data-lucide="award" class="w-5 h-5"></i>
+          </div>
+          <div class="truncate">
+            <p class="text-sm sm:text-base font-bold text-ink-900 leading-tight truncate">นายไพศาล จันติ</p>
+            <p class="text-xs text-ochre-700 truncate">ครูผู้ช่วย • โรงเรียนถิ่นโอภาสวิทยา</p>
+          </div>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex items-center gap-1 text-sm font-medium text-ink-800">
+          <a href="#home" class="px-3 py-2 rounded-lg hover:bg-ochre-50 hover:text-ochre-700 transition">หน้าหลัก</a>
+          <a href="#evaluations" class="px-3 py-2 rounded-lg hover:bg-ochre-50 hover:text-ochre-700 transition">การประเมิน 4 ครั้ง</a>
+          <a href="#evidence" class="px-3 py-2 rounded-lg hover:bg-ochre-50 hover:text-ochre-700 transition">คลังหลักฐานกลาง</a>
+          <a href="#profile" class="px-3 py-2 rounded-lg hover:bg-ochre-50 hover:text-ochre-700 transition">ข้อมูลและกรรมการ</a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="openManageBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-ochre-100 text-ochre-800 hover:bg-ochre-200 border border-ochre-300/80 transition">
+            <i data-lucide="sliders-horizontal" class="w-4 h-4"></i>
+            <span class="hidden sm:inline">จัดการลิงก์รอบประเมิน</span>
+            <span class="sm:hidden">จัดการ</span>
+          </button>
+          <button id="mobileMenuBtn" type="button" aria-label="เปิดเมนูนำทาง" class="md:hidden p-2 rounded-lg text-ink-800 hover:bg-ochre-100 transition">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Nav Drawer -->
+      <div id="mobileMenu" class="hidden md:hidden pb-4 pt-2 border-t border-ochre-100">
+        <div class="flex flex-col gap-1 text-sm font-medium text-ink-800">
+          <a href="#home" class="mobile-nav-link px-3 py-2 rounded-lg hover:bg-ochre-50">หน้าหลัก</a>
+          <a href="#evaluations" class="mobile-nav-link px-3 py-2 rounded-lg hover:bg-ochre-50">การประเมิน 4 ครั้ง</a>
+          <a href="#evidence" class="mobile-nav-link px-3 py-2 rounded-lg hover:bg-ochre-50">คลังหลักฐานกลาง</a>
+          <a href="#profile" class="mobile-nav-link px-3 py-2 rounded-lg hover:bg-ochre-50">ข้อมูลผู้ขอรับการประเมินและคณะกรรมการ</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-pattern text-white relative overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+      <div class="grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-ochre-300/40 text-ochre-200 text-xs sm:text-sm font-medium">
+            <i data-lucide="shield-check" class="w-4 h-4 text-ochre-300"></i>
+            <span>การเตรียมความพร้อมและพัฒนาอย่างเข้ม ตำแหน่งครูผู้ช่วย (2 ปี 4 ครั้ง)</span>
+          </div>
+
+          <h1 class="text-2xl sm:text-4xl lg:text-5xl font-bold leading-snug tracking-tight">
+            ศูนย์รวมรายงานผลการปฏิบัติงาน
+            <span class="block text-ochre-300 mt-1">นายไพศาล จันติ (ครูท็อป)</span>
+          </h1>
+
+          <p class="text-ochre-100/90 text-sm sm:text-base leading-relaxed max-w-2xl">
+            กลุ่มสาระการเรียนรู้วิทยาศาสตร์และเทคโนโลยี โรงเรียนถิ่นโอภาสวิทยา
+            สังกัดสำนักงานเขตพื้นที่การศึกษามัธยมศึกษาแพร่ —
+            หน้าหลักสำหรับคณะกรรมการประเมินเพื่อเข้าดูรายงานการปฏิบัติตนและการปฏิบัติงานต่อเนื่องทั้ง 4 ครั้ง
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="#evaluations" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-ochre-500 hover:bg-ochre-400 text-white font-semibold text-sm shadow-lg shadow-black/20 transition">
+              <i data-lucide="folder-open" class="w-4 h-4"></i>
+              <span>เลือกรอบการประเมิน (1–4)</span>
+            </a>
+            <a href="https://topcom1.my.canva.site/paisan" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/25 font-medium text-sm transition">
+              <span>เปิดรายงานครั้งที่ 1 ทันที</span>
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Progress Summary Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white/10 backdrop-blur-md border border-ochre-300/30 rounded-2xl p-5 sm:p-6 shadow-xl space-y-5">
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-ochre-200 font-semibold">ความคืบหน้าตลอด 2 ปี</p>
+                <h2 class="text-lg sm:text-xl font-bold text-white mt-0.5">สถานะการประเมินอย่างเข้ม</h2>
+              </div>
+              <span id="heroProgressBadge" class="px-3 py-1 rounded-full bg-ochre-400/25 border border-ochre-300/50 text-ochre-200 text-xs sm:text-sm font-bold">
+                1 / 4 ครั้ง
+              </span>
+            </div>
+
+            <!-- Progress Bar -->
+            <div>
+              <div class="flex justify-between text-xs text-ochre-100/90 mb-2">
+                <span>ความสำเร็จสะสม</span>
+                <span id="heroProgressPercent" class="font-semibold text-ochre-300">25%</span>
+              </div>
+              <div class="w-full h-2.5 bg-black/30 rounded-full overflow-hidden">
+                <div id="heroProgressBar" class="h-full bg-gradient-to-r from-ochre-400 to-ochre-200 rounded-full transition-all duration-500" style="width: 25%;"></div>
+              </div>
+            </div>
+
+            <!-- 4-Step Mini Stepper -->
+            <div id="heroStepper" class="grid grid-cols-4 gap-2 pt-1"></div>
+
+            <!-- Quick Stats -->
+            <div class="grid grid-cols-3 gap-2 pt-3 border-t border-white/15 text-center">
+              <div class="bg-black/20 rounded-xl p-2.5">
+                <p class="text-lg font-bold text-ochre-200">26</p>
+                <p class="text-[11px] text-ochre-100/80">ชม.สอน/สัปดาห์</p>
+              </div>
+              <div class="bg-black/20 rounded-xl p-2.5">
+                <p class="text-lg font-bold text-ochre-200">100K</p>
+                <p class="text-[11px] text-ochre-100/80">งบเครือข่าย NT</p>
+              </div>
+              <div class="bg-black/20 rounded-xl p-2.5">
+                <p class="text-lg font-bold text-ochre-200">7+</p>
+                <p class="text-[11px] text-ochre-100/80">คลังหลักฐาน/สื่อ</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="h-1.5 gold-divider w-full"></div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-14">
+
+    <!-- Section 1: 4 Evaluation Rounds -->
+    <section id="evaluations" class="scroll-mt-24 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-ochre-600">Evaluation Portal</p>
+          <h2 class="text-2xl sm:text-3xl font-bold text-ink-900 mt-1">รายงานการประเมินครูผู้ช่วย ทั้ง 4 ครั้ง</h2>
+          <p class="text-sm text-gray-600 mt-1">คลิกเลือกแต่ละรอบเพื่อเข้าสู่หน้าเว็บไซต์รายงานผลการปฏิบัติตนและผลการปฏิบัติงาน</p>
+        </div>
+        <button id="openManageBtnInline" type="button" class="self-start sm:self-auto inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-ochre-700 hover:text-ochre-900 bg-white border border-ochre-200 px-3.5 py-2 rounded-xl shadow-sm transition">
+          <i data-lucide="edit-3" class="w-4 h-4"></i>
+          <span>เพิ่ม/แก้ไขลิงก์รอบที่ 2–4</span>
+        </button>
+      </div>
+
+      <div id="roundsGrid" class="grid md:grid-cols-2 gap-5"></div>
+    </section>
+
+    <!-- Section 2: Central Evidence & Innovation Hub -->
+    <section id="evidence" class="scroll-mt-24 space-y-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-ochre-600">Central Evidence & Media</p>
+          <h2 class="text-2xl sm:text-3xl font-bold text-ink-900 mt-1">คลังหลักฐานและสื่อนวัตกรรมกลาง</h2>
+          <p class="text-sm text-gray-600 mt-1">รวบรวมโฟลเดอร์เอกสาร Google Drive และผลงานการจัดการเรียนรู้ด้วย AI ไว้ในจุดเดียว</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div id="evidenceFilters" class="inline-flex flex-wrap gap-2 bg-white p-1.5 rounded-xl border border-ochre-200 shadow-sm self-start">
+          <button type="button" data-filter="all" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition bg-ochre-600 text-white">
+            ทั้งหมด (7)
+          </button>
+          <button type="button" data-filter="drive" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition text-ink-800 hover:bg-ochre-50">
+            เอกสาร Google Drive (3)
+          </button>
+          <button type="button" data-filter="media" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition text-ink-800 hover:bg-ochre-50">
+            สื่อและผลงาน AI (4)
+          </button>
+        </div>
+      </div>
+
+      <div id="evidenceGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- Section 3: Profile, Highlights & Committee -->
+    <section id="profile" class="scroll-mt-24 space-y-6">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-wider text-ochre-600">Profile & Committee</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-ink-900 mt-1">ข้อมูลผู้ขอรับการประเมินและคณะกรรมการ</h2>
+        <p class="text-sm text-gray-600 mt-1">ข้อมูลพื้นฐานที่ใช้ร่วมกันตลอดระยะเวลาเตรียมความพร้อมและพัฒนาอย่างเข้ม 2 ปี</p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-6">
+        <!-- Teacher Profile Card -->
+        <div class="lg:col-span-7 bg-white rounded-2xl border border-ochre-200/90 shadow-sm p-6 space-y-5">
+          <div class="flex items-start gap-4">
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-ochre-500 to-ochre-700 text-white flex items-center justify-center shrink-0 shadow-sm">
+              <i data-lucide="user-check" class="w-7 h-7"></i>
+            </div>
+            <div>
+              <h3 class="text-lg sm:text-xl font-bold text-ink-900">นายไพศาล จันติ (ครูท็อป)</h3>
+              <p class="text-sm font-medium text-ochre-700">ตำแหน่ง ครูผู้ช่วย • กลุ่มสาระการเรียนรู้วิทยาศาสตร์และเทคโนโลยี</p>
+              <p class="text-xs text-gray-500 mt-0.5">โรงเรียนถิ่นโอภาสวิทยา สังกัดสำนักงานเขตพื้นที่การศึกษามัธยมศึกษาแพร่</p>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-3 text-sm">
+            <div class="bg-ochre-50/80 rounded-xl p-3.5 border border-ochre-100">
+              <p class="text-xs font-semibold text-ochre-700 mb-1 flex items-center gap-1.5">
+                <i data-lucide="graduation-cap" class="w-4 h-4"></i> ประวัติการศึกษา
+              </p>
+              <ul class="space-y-1 text-gray-700 text-xs sm:text-sm">
+                <li>• ประถมศึกษา: โรงเรียนบ้านตลิ่งชัน</li>
+                <li>• มัธยมศึกษา: โรงเรียนบ้านด่านลานหอยวิทยา</li>
+                <li>• ปริญญาตรี: มหาวิทยาลัยราชภัฏลำปาง</li>
+              </ul>
+            </div>
+
+            <div class="bg-ochre-50/80 rounded-xl p-3.5 border border-ochre-100">
+              <p class="text-xs font-semibold text-ochre-700 mb-1 flex items-center gap-1.5">
+                <i data-lucide="briefcase" class="w-4 h-4"></i> ภาระงานและหน้าที่พิเศษ
+              </p>
+              <ul class="space-y-1 text-gray-700 text-xs sm:text-sm">
+                <li>• งานสอนและกิจกรรม: 26 ชม./สัปดาห์ (ม.1–ม.6)</li>
+                <li>• ฝ่ายเทคโนโลยีสารสนเทศ / งานวิชาการ</li>
+                <li>• งานประชาสัมพันธ์ / ระบบดูแลช่วยเหลือนักเรียน (ESS)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2 border-t border-ochre-100 text-xs sm:text-sm text-gray-600">
+            <span class="inline-flex items-center gap-1.5">
+              <i data-lucide="phone" class="w-4 h-4 text-ochre-600"></i> 096-3592393
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <i data-lucide="mail" class="w-4 h-4 text-ochre-600"></i> astopr2@gmail.com
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <i data-lucide="trophy" class="w-4 h-4 text-ochre-600"></i> ผลงานเด่น: เครือข่ายอินเทอร์เน็ต NT (100,000 บาท)
+            </span>
+          </div>
+        </div>
+
+        <!-- Committee Card -->
+        <div class="lg:col-span-5 bg-white rounded-2xl border border-ochre-200/90 shadow-sm p-6 space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-bold text-ink-900 flex items-center gap-2">
+              <i data-lucide="users" class="w-5 h-5 text-ochre-600"></i>
+              <span>คณะกรรมการประเมิน</span>
+            </h3>
+            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-ochre-100 text-ochre-800">3 ท่าน</span>
+          </div>
+
+          <div class="space-y-3">
+            <div class="flex items-center gap-3.5 p-3.5 rounded-xl bg-ochre-50/70 border border-ochre-100">
+              <div class="w-10 h-10 rounded-full bg-ochre-600 text-white flex items-center justify-center font-bold text-sm shrink-0">1</div>
+              <div>
+                <p class="font-semibold text-ink-900 text-sm sm:text-base">นางสาวจุนจิรา เป็งยะสา</p>
+                <p class="text-xs font-medium text-ochre-700">ประธานกรรมการประเมิน</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-3.5 p-3.5 rounded-xl bg-ochre-50/70 border border-ochre-100">
+              <div class="w-10 h-10 rounded-full bg-ochre-500 text-white flex items-center justify-center font-bold text-sm shrink-0">2</div>
+              <div>
+                <p class="font-semibold text-ink-900 text-sm sm:text-base">นายวีระชัย จันทร์สุข</p>
+                <p class="text-xs font-medium text-ochre-700">กรรมการประเมิน</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-3.5 p-3.5 rounded-xl bg-ochre-50/70 border border-ochre-100">
+              <div class="w-10 h-10 rounded-full bg-ochre-500 text-white flex items-center justify-center font-bold text-sm shrink-0">3</div>
+              <div>
+                <p class="font-semibold text-ink-900 text-sm sm:text-base">นางสาวจิตตะกานต์ เทพศิริพันธ์</p>
+                <p class="text-xs font-medium text-ochre-700">กรรมการประเมิน</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-ink-900 text-ochre-100/80 border-t-4 border-ochre-500 mt-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+      <div class="text-center sm:text-left">
+        <p class="font-semibold text-white">ศูนย์รวมการประเมินครูผู้ช่วย 2 ปี 4 ครั้ง — นายไพศาล จันติ</p>
+        <p class="text-ochre-200/75 mt-0.5">โรงเรียนถิ่นโอภาสวิทยา สำนักงานเขตพื้นที่การศึกษามัธยมศึกษาแพร่</p>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="#home" class="hover:text-ochre-300 transition">กลับขึ้นด้านบน</a>
+        <a href="https://topcom1.my.canva.site/paisan" target="_blank" rel="noopener noreferrer" class="text-ochre-300 hover:text-ochre-200 inline-flex items-center gap-1 transition">
+          <span>เว็บประเมินครั้งที่ 1</span>
+          <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Manage Links Modal -->
+  <div id="manageModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
+    <div class="bg-white rounded-2xl max-w-lg w-full shadow-2xl border border-ochre-200 overflow-hidden">
+      <div class="flex items-center justify-between px-6 py-4 bg-ochre-50 border-b border-ochre-200">
+        <div class="flex items-center gap-2">
+          <i data-lucide="sliders-horizontal" class="w-5 h-5 text-ochre-700"></i>
+          <h3 class="font-bold text-ink-900 text-base sm:text-lg">จัดการลิงก์และสถานะรอบประเมิน</h3>
+        </div>
+        <button id="closeModalBtn" type="button" aria-label="ปิดหน้าต่าง" class="p-1.5 rounded-lg text-gray-500 hover:bg-ochre-100 hover:text-ink-900 transition">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <form id="roundEditForm" class="p-6 space-y-4">
+        <div>
+          <label for="roundSelect" class="block text-xs font-semibold text-gray-700 mb-1">เลือกรอบที่ต้องการแก้ไข</label>
+          <select id="roundSelect" class="w-full rounded-xl border border-ochre-200 bg-ochre-50/40 px-3.5 py-2.5 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-ochre-500">
+            <option value="1">การประเมินครั้งที่ 1</option>
+            <option value="2">การประเมินครั้งที่ 2</option>
+            <option value="3">การประเมินครั้งที่ 3</option>
+            <option value="4">การประเมินครั้งที่ 4</option>
+          </select>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label for="statusSelect" class="block text-xs font-semibold text-gray-700 mb-1">สถานะการประเมิน</label>
+            <select id="statusSelect" class="w-full rounded-xl border border-gray-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ochre-500">
+              <option value="completed">ประเมินเรียบร้อยแล้ว</option>
+              <option value="in_progress">กำลังเตรียมข้อมูล / รอบถัดไป</option>
+              <option value="upcoming">รอดำเนินการ</option>
+            </select>
+          </div>
+          <div>
+            <label for="periodInput" class="block text-xs font-semibold text-gray-700 mb-1">ช่วงเวลา / ปีการศึกษา</label>
+            <input id="periodInput" type="text" placeholder="เช่น รอบที่ 2 (6 เดือนหลัง)" class="w-full rounded-xl border border-gray-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ochre-500" />
+          </div>
+        </div>
+
+        <div>
+          <label for="urlInput" class="block text-xs font-semibold text-gray-700 mb-1">ลิงก์เว็บไซต์รายงาน (URL)</label>
+          <input id="urlInput" type="url" placeholder="https://..." class="w-full rounded-xl border border-gray-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ochre-500" />
+        </div>
+
+        <div>
+          <label for="summaryInput" class="block text-xs font-semibold text-gray-700 mb-1">ไฮไลต์หรือรายละเอียดสั้น ๆ</label>
+          <textarea id="summaryInput" rows="3" placeholder="สรุปภาระงานหรือผลงานเด่นของรอบนี้..." class="w-full rounded-xl border border-gray-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ochre-500"></textarea>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-gray-100">
+          <div class="flex items-center gap-2">
+            <button id="copyConfigBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold text-ochre-700 bg-ochre-50 hover:bg-ochre-100 border border-ochre-200 transition">
+              <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+              <span>คัดลอก JSON</span>
+            </button>
+            <button id="resetDataBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold text-gray-600 hover:bg-gray-100 transition">
+              <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+              <span>ค่าเริ่มต้น</span>
+            </button>
+          </div>
+          <button type="submit" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl text-sm font-semibold bg-ochre-600 hover:bg-ochre-700 text-white shadow-sm transition">
+            <i data-lucide="save" class="w-4 h-4"></i>
+            <span>บันทึกการแก้ไข</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2 bg-ink-900 text-white text-sm font-medium px-4 py-3 rounded-xl shadow-lg border border-ochre-400/40">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-ochre-300"></i>
+    <span id="toastMessage">บันทึกเรียบร้อย</span>
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'paisan_eval_hub_v1';
+
+    const DEFAULT_ROUNDS = [
+      {
+        id: 1,
+        title: 'การประเมินครั้งที่ 1',
+        period: 'รอบที่ 1 (6 เดือนแรก)',
+        status: 'completed',
+        url: 'https://topcom1.my.canva.site/paisan',
+        platformLabel: 'Canva Website (เว็บเดิม)',
+        summary: 'รายงานครบทั้งองค์ประกอบที่ 1 ด้านการปฏิบัติตน และองค์ประกอบที่ 2 ด้านการปฏิบัติงาน พร้อมภาระงาน 26 ชม./สัปดาห์, โครงการปรับปรุงเครือข่ายอินเทอร์เน็ต NT (100,000 บาท) และสื่อ AI',
+        tags: ['องค์ประกอบที่ 1–2', 'โครงการ NT 100,000 บาท', 'สื่อการสอน AI']
+      },
+      {
+        id: 2,
+        title: 'การประเมินครั้งที่ 2',
+        period: 'รอบที่ 2 (อยู่ระหว่างรวบรวมข้อมูล)',
+        status: 'in_progress',
+        url: '',
+        platformLabel: 'รอเชื่อมต่อลิงก์รายงาน',
+        summary: 'อยู่ระหว่างรวบรวมข้อมูลภาระงาน ผลงานนวัตกรรม และหลักฐานการปฏิบัติงานสำหรับรอบการประเมินครั้งที่ 2',
+        tags: ['กำลังเตรียมข้อมูล', 'รอบถัดไป']
+      },
+      {
+        id: 3,
+        title: 'การประเมินครั้งที่ 3',
+        period: 'รอบที่ 3 (ปีที่ 2 — 6 เดือนแรก)',
+        status: 'upcoming',
+        url: '',
+        platformLabel: 'รอดำเนินการ',
+        summary: 'แผนการนำเสนอพัฒนาการด้านการจัดการเรียนรู้ วิจัยในชั้นเรียน และผลงานเชิงประจักษ์ของผู้เรียนในปีที่ 2',
+        tags: ['ปีที่ 2', 'รอดำเนินการ']
+      },
+      {
+        id: 4,
+        title: 'การประเมินครั้งที่ 4',
+        period: 'รอบที่ 4 (สรุปผลครบ 2 ปี)',
+        status: 'upcoming',
+        url: '',
+        platformLabel: 'รอดำเนินการ',
+        summary: 'สรุปผลการเตรียมความพร้อมและพัฒนาอย่างเข้มครบ 2 ปี เพื่อแต่งตั้งให้ดำรงตำแหน่งครู (คศ.1)',
+        tags: ['สรุปผลครบ 2 ปี', 'รอดำเนินการ']
+      }
+    ];
+
+    const EVIDENCE_ITEMS = [
+      {
+        id: 'drive-1',
+        category: 'drive',
+        title: 'โฟลเดอร์รายงานองค์ประกอบที่ 1 (ด้านการปฏิบัติตน)',
+        subtitle: 'Google Drive • เอกสารและภาพกิจกรรมประกอบการประเมิน',
+        url: 'https://drive.google.com/drive/folders/1JobwyYt8Vao7Rc7KAIn14HdDeSSAQnL1?usp=sharing',
+        icon: 'folder-open',
+        badge: 'Google Drive'
+      },
+      {
+        id: 'drive-2',
+        category: 'drive',
+        title: 'โฟลเดอร์รายงานองค์ประกอบที่ 2 (ด้านการปฏิบัติงาน)',
+        subtitle: 'Google Drive • แผนการสอน ภาระงาน และงานบริหารสถานศึกษา',
+        url: 'https://drive.google.com/drive/folders/1jHSvL3sF-Hqqy8C26wFodmgmLBpSlqxG?usp=sharing',
+        icon: 'folder-open',
+        badge: 'Google Drive'
+      },
+      {
+        id: 'drive-3',
+        category: 'drive',
+        title: 'แฟ้มเกียรติบัตรและหลักฐานประกอบ',
+        subtitle: 'Google Drive • เกียรติบัตรการอบรมและผลงานที่ภาคภูมิใจ',
+        url: 'https://drive.google.com/drive/folders/10F3rnSyUHH_zDsex0Rq09CAxPReAdVy1?usp=sharing',
+        icon: 'award',
+        badge: 'Google Drive'
+      },
+      {
+        id: 'media-1',
+        category: 'media',
+        title: 'สื่อการสอน: อุปกรณ์คอมพิวเตอร์',
+        subtitle: 'Canva Interactive Media • สื่อประกอบการจัดการเรียนรู้',
+        url: 'https://topcom1.my.canva.site/paisan1',
+        icon: 'monitor',
+        badge: 'สื่อการสอน'
+      },
+      {
+        id: 'media-2',
+        category: 'media',
+        title: 'ผลงานนักเรียน: AI สร้างสตอรี่บอร์ด / การ์ตูน 3D / สติกเกอร์',
+        subtitle: 'Padlet Showcase • บูรณาการปัญญาประดิษฐ์ในชั้นเรียน',
+        url: 'https://padlet.com/astopr2/21-ou4fckgin2iefggm',
+        icon: 'sparkles',
+        badge: 'Padlet AI'
+      },
+      {
+        id: 'media-3',
+        category: 'media',
+        title: 'ผลงานนักเรียน: AI สร้างแอปพลิเคชันด้วย PartyRock',
+        subtitle: 'Padlet Showcase • การพัฒนาแอปพลิเคชันเบื้องต้นด้วย AI',
+        url: 'https://padlet.com/astopr2/ai-vyip8xcivo4lwr5i',
+        icon: 'cpu',
+        badge: 'Padlet AI'
+      },
+      {
+        id: 'media-4',
+        category: 'media',
+        title: 'ผลงานนักเรียน: AI สร้างรูปถ่ายหน้าตรง',
+        subtitle: 'Padlet Showcase • การประยุกต์ใช้ AI เพื่อการสร้างสรรค์ภาพ',
+        url: 'https://padlet.com/astopr2/ai-dk674cngy9sujx0i',
+        icon: 'image',
+        badge: 'Padlet AI'
+      }
+    ];
+
+    let rounds = loadRounds();
+    let currentFilter = 'all';
+    let toastTimer = null;
+
+    function loadRounds() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (Array.isArray(parsed) && parsed.length === 4) {
+            return parsed;
+          }
+        }
+      } catch (e) {
+        // Ignore storage restrictions
+      }
+      return DEFAULT_ROUNDS.map(r => ({ ...r, tags: [...r.tags] }));
+    }
+
+    function saveRounds() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(rounds));
+      } catch (e) {
+        // Ignore storage restrictions
+      }
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toastMessage');
+      toastMsg.textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2800);
+    }
+
+    function getStatusMeta(status) {
+      if (status === 'completed') {
+        return {
+          label: 'ประเมินเรียบร้อยแล้ว',
+          badgeClass: 'bg-emerald-50 text-emerald-700 border-emerald-200',
+          dotClass: 'bg-emerald-500',
+          stepClass: 'bg-emerald-500/25 border-emerald-300/60 text-emerald-200',
+          icon: 'check-circle-2'
+        };
+      }
+      if (status === 'in_progress') {
+        return {
+          label: 'กำลังเตรียมข้อมูล',
+          badgeClass: 'bg-ochre-100 text-ochre-800 border-ochre-300',
+          dotClass: 'bg-ochre-500',
+          stepClass: 'bg-ochre-400/25 border-ochre-300/60 text-ochre-200',
+          icon: 'clock'
+        };
+      }
+      return {
+        label: 'รอดำเนินการ',
+        badgeClass: 'bg-gray-100 text-gray-600 border-gray-200',
+        dotClass: 'bg-gray-400',
+        stepClass: 'bg-white/5 border-white/15 text-white/60',
+        icon: 'lock'
+      };
+    }
+
+    function renderHeroProgress() {
+      const completedCount = rounds.filter(r => r.status === 'completed').length;
+      const pct = Math.round((completedCount / rounds.length) * 100);
+      document.getElementById('heroProgressBadge').textContent = `${completedCount} / ${rounds.length} ครั้ง`;
+      document.getElementById('heroProgressPercent').textContent = `${pct}%`;
+      document.getElementById('heroProgressBar').style.width = `${pct}%`;
+
+      const stepper = document.getElementById('heroStepper');
+      stepper.innerHTML = rounds.map(r => {
+        const meta = getStatusMeta(r.status);
+        return `
+          <div class="rounded-xl border px-2 py-2 text-center ${meta.stepClass}">
+            <p class="text-[11px] font-semibold">ครั้งที่ ${r.id}</p>
+            <div class="flex justify-center mt-1">
+              <i data-lucide="${meta.icon}" class="w-4 h-4"></i>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderRounds() {
+      const grid = document.getElementById('roundsGrid');
+      grid.innerHTML = rounds.map(r => {
+        const meta = getStatusMeta(r.status);
+        const hasUrl = Boolean(r.url && r.url.trim());
+        const borderAccent = r.status === 'completed'
+          ? 'border-ochre-300 ring-1 ring-ochre-200/60'
+          : r.status === 'in_progress'
+            ? 'border-ochre-200 border-dashed'
+            : 'border-gray-200';
+
+        const actionHtml = hasUrl
+          ? `<a href="${escapeAttr(r.url)}" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-4 py-2.5 rounded-xl bg-ochre-600 hover:bg-ochre-700 text-white text-sm font-semibold shadow-sm transition">
+               <span>เปิดเว็บไซต์รายงานครั้งที่ ${r.id}</span>
+               <i data-lucide="external-link" class="w-4 h-4"></i>
+             </a>`
+          : `<button type="button" data-edit-round="${r.id}"
+               class="open-round-edit inline-flex items-center justify-center gap-2 w-full sm:w-auto px-4 py-2.5 rounded-xl bg-ochre-50 hover:bg-ochre-100 text-ochre-800 border border-ochre-200 text-sm font-semibold transition">
+               <i data-lucide="link-2" class="w-4 h-4"></i>
+               <span>ใส่ลิงก์เมื่อพร้อม</span>
+             </button>`;
+
+        return `
+          <article class="bg-white rounded-2xl border ${borderAccent} p-6 shadow-sm card-hover flex flex-col justify-between gap-5">
+            <div class="space-y-3.5">
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <div class="w-11 h-11 rounded-xl ${r.status === 'completed' ? 'bg-ochre-600 text-white' : 'bg-ochre-100 text-ochre-800'} flex items-center justify-center font-bold text-lg shrink-0">
+                    ${r.id}
+                  </div>
+                  <div>
+                    <h3 class="text-lg font-bold text-ink-900 leading-tight">${escapeHtml(r.title)}</h3>
+                    <p class="text-xs text-gray-500 mt-0.5">${escapeHtml(r.period)}</p>
+                  </div>
+                </div>
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold border shrink-0 ${meta.badgeClass}">
+                  <span class="w-1.5 h-1.5 rounded-full ${meta.dotClass}"></span>
+                  ${meta.label}
+                </span>
+              </div>
+
+              <p class="text-sm text-gray-600 leading-relaxed">
+                ${escapeHtml(r.summary)}
+              </p>
+
+              <div class="flex flex-wrap gap-1.5">
+                ${r.tags.map(tag => `<span class="px-2.5 py-1 rounded-lg bg-ochre-50 text-ochre-800 text-xs font-medium border border-ochre-100">${escapeHtml(tag)}</span>`).join('')}
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-gray-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <span class="text-xs text-gray-500 flex items-center gap-1.5">
+                <i data-lucide="globe" class="w-3.5 h-3.5 text-ochre-600"></i>
+                ${hasUrl ? escapeHtml(r.platformLabel || 'เชื่อมต่อลิงก์แล้ว') : 'ยังไม่ได้เชื่อมลิงก์รายงาน'}
+              </span>
+              <div class="flex items-center gap-2">
+                ${actionHtml}
+                ${hasUrl ? `<button type="button" data-edit-round="${r.id}" title="แก้ไขลิงก์รอบนี้" aria-label="แก้ไขลิงก์รอบที่ ${r.id}" class="open-round-edit p-2.5 rounded-xl border border-gray-200 text-gray-500 hover:bg-ochre-50 hover:text-ochre-700 transition"><i data-lucide="pencil" class="w-4 h-4"></i></button>` : ''}
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('.open-round-edit').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = Number(btn.getAttribute('data-edit-round'));
+          openModal(id);
+        });
+      });
+    }
+
+    function renderEvidence() {
+      const grid = document.getElementById('evidenceGrid');
+      const filtered = currentFilter === 'all'
+        ? EVIDENCE_ITEMS
+        : EVIDENCE_ITEMS.filter(item => item.category === currentFilter);
+
+      grid.innerHTML = filtered.map(item => `
+        <a href="${escapeAttr(item.url)}" target="_blank" rel="noopener noreferrer"
+           class="group bg-white rounded-2xl border border-ochre-200/80 p-5 shadow-sm card-hover flex flex-col justify-between gap-4">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <div class="w-10 h-10 rounded-xl ${item.category === 'drive' ? 'bg-ochre-100 text-ochre-700' : 'bg-amber-100 text-amber-800'} flex items-center justify-center">
+                <i data-lucide="${item.icon}" class="w-5 h-5"></i>
+              </div>
+              <span class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-ochre-50 text-ochre-800 border border-ochre-200/80">
+                ${escapeHtml(item.badge)}
+              </span>
+            </div>
+            <div>
+              <h3 class="font-bold text-ink-900 text-sm sm:text-base group-hover:text-ochre-700 transition leading-snug">
+                ${escapeHtml(item.title)}
+              </h3>
+              <p class="text-xs text-gray-500 mt-1">${escapeHtml(item.subtitle)}</p>
+            </div>
+          </div>
+          <div class="flex items-center justify-between text-xs font-semibold text-ochre-700 pt-3 border-t border-ochre-100">
+            <span>เปิดดูหลักฐาน</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+          </div>
+        </a>
+      `).join('');
+    }
+
+    function renderAll() {
+      renderHeroProgress();
+      renderRounds();
+      renderEvidence();
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function escapeAttr(str) {
+      return escapeHtml(str);
+    }
+
+    // Modal Controls
+    const modal = document.getElementById('manageModal');
+    const roundSelect = document.getElementById('roundSelect');
+    const statusSelect = document.getElementById('statusSelect');
+    const periodInput = document.getElementById('periodInput');
+    const urlInput = document.getElementById('urlInput');
+    const summaryInput = document.getElementById('summaryInput');
+
+    function populateForm(roundId) {
+      const target = rounds.find(r => r.id === Number(roundId)) || rounds[0];
+      roundSelect.value = String(target.id);
+      statusSelect.value = target.status;
+      periodInput.value = target.period;
+      urlInput.value = target.url;
+      summaryInput.value = target.summary;
+    }
+
+    function openModal(roundId = 2) {
+      populateForm(roundId);
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    document.getElementById('openManageBtn').addEventListener('click', () => openModal(2));
+    document.getElementById('openManageBtnInline').addEventListener('click', () => openModal(2));
+    document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    roundSelect.addEventListener('change', () => populateForm(Number(roundSelect.value)));
+
+    document.getElementById('roundEditForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const id = Number(roundSelect.value);
+      const idx = rounds.findIndex(r => r.id === id);
+      if (idx !== -1) {
+        const cleanUrl = urlInput.value.trim();
+        rounds[idx] = {
+          ...rounds[idx],
+          status: statusSelect.value,
+          period: periodInput.value.trim() || rounds[idx].period,
+          url: cleanUrl,
+          platformLabel: cleanUrl ? (cleanUrl.includes('canva.site') ? 'Canva Website' : 'ลิงก์รายงานออนไลน์') : 'รอเชื่อมต่อลิงก์รายงาน',
+          summary: summaryInput.value.trim() || rounds[idx].summary
+        };
+        saveRounds();
+        renderAll();
+        closeModal();
+        showToast(`อัปเดตข้อมูลการประเมินครั้งที่ ${id} เรียบร้อยแล้ว`);
+      }
+    });
+
+    document.getElementById('resetDataBtn').addEventListener('click', () => {
+      rounds = DEFAULT_ROUNDS.map(r => ({ ...r, tags: [...r.tags] }));
+      saveRounds();
+      populateForm(Number(roundSelect.value));
+      renderAll();
+      showToast('คืนค่าข้อมูลเริ่มต้นเรียบร้อยแล้ว');
+    });
+
+    document.getElementById('copyConfigBtn').addEventListener('click', () => {
+      const jsonText = JSON.stringify(rounds, null, 2);
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(jsonText)
+          .then(() => showToast('คัดลอกข้อมูล JSON สำหรับอัปเดตโค้ดแล้ว'))
+          .catch(() => fallbackCopy(jsonText));
+      } else {
+        fallbackCopy(jsonText);
+      }
+    });
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('คัดลอกข้อมูล JSON เรียบร้อยแล้ว');
+      } catch (e) {
+        showToast('ไม่สามารถคัดลอกอัตโนมัติได้');
+      }
+      document.body.removeChild(ta);
+    }
+
+    // Evidence Filter Controls
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentFilter = btn.getAttribute('data-filter');
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          const active = b.getAttribute('data-filter') === currentFilter;
+          b.className = active
+            ? 'filter-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition bg-ochre-600 text-white'
+            : 'filter-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition text-ink-800 hover:bg-ochre-50';
+        });
+        renderEvidence();
+        if (window.lucide) window.lucide.createIcons();
+      });
+    });
+
+    // Mobile Menu Toggle
+    const mobileMenu = document.getElementById('mobileMenu');
+    document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Initial Render
+    renderAll();
+  </script>
+</body>
+</html>
